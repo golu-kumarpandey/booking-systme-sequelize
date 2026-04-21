@@ -1,0 +1,22 @@
+### 
+POST http://localhost:3001/bookuser 
+Content-Type: application/json
+
+{
+    "name" : "devid", 
+    "email" : "devid@1122"
+}
+
+### 
+GET http://localhost:3001/bookuser
+
+###
+POST http://localhost:3001/bookBus
+Content-Type: application/json
+
+{
+    "seats": "40"
+}
+
+###
+GET http://localhost:3001/bookbus/available/20
